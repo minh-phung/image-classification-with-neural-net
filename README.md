@@ -50,14 +50,14 @@ flowchart TD
 
 with the learn rate of 0.001, has 1201 parameters, and requires 1,973,071 mac per pass. The weights are kaiming uniform initialized and the biases start at zero (ApX Machine Learning, 2026).
 
-The train and validate set losses are saved in 'selection/prediction', along with the np.array of the predictions. Rather than using the seed that corresponds to the minimum loss, or averaging across all, a softmax normalization is used on the compliment of the loss, with the scaling parameter chosen so that seed with the minimum loss holds 30% of the weight (scipy.optimize.minimize). The result is
+The train and validate set losses are saved in 'selection/prediction', along with the numpy.array of the predictions. Rather than using the seed that corresponds to the minimum loss, or averaging across all, a softmax normalization is used on the complement of the loss, with the scaling parameter chosen so that seed with the minimum loss holds 30% of the weight (scipy.optimize.minimize). The result is
 
 | Actual \ Predicted | Positive | Negative |
 |---|---|---|
 | Positive | 15 | 2 |
 | Negative | 1 | 7 |
 
-which gives a true positive rate of P( cat | positive ) = 0.9375 and a true negative rate of P( not cat | negative ) = 0.78. The accuracy is 0.88. 
+which gives a true positive rate of P( cat | positive ) = 0.9375 and a true negative rate of P( not cat | negative ) = 0.7778. The accuracy is 0.88. 
 
 Reference:
 
@@ -65,7 +65,7 @@ ApX Machine Learning (2026). Introduction to Neural Network. [Apxml](https://apx
 
 Grosse, R. (2019). CSC421/2516: Neural Networks and Deep Learning, Lecture 9: Convolutional Networks. University of Toronto. [csc421/2515](https://www.cs.toronto.edu/~rgrosse/courses/csc421_2019/readings/L09%20Convolutional%20Networks.pdf).
 
-Hastie, T., Tibshirani, R., & Friedman, J. (2001). The Elements of Statistical Learning: Data Mining, Inference, and Prediction.
+Hastie, T., Tibshirani, R., Friedman, J. (2001). The Elements of Statistical Learning: Data Mining, Inference, and Prediction.
 
 Karpathy, A., Johnson, J., Yeung, S. (2016). CS231n: Convolutional Neural Networks for Visual Recognition. Stanford University Course Notes. [csc231](https://cs231n.github.io/convolutional-networks/).
 
