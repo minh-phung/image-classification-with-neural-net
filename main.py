@@ -6,6 +6,7 @@ import os
 import pandas as pd
 import matplotlib.pyplot as plt
 import ast
+import torch
 
 from fit import FitNet
 import plot
@@ -362,7 +363,7 @@ weight_sum = 0
 for row in df_weight.itertuples():
     
     prediction = np.load(
-        "selection/prediction/" + str(row.seed) + "_pred.npy"
+        "selection/prediction/" + str(row.seed) + "_y_test.npy"
     )
     
     full_prediction += prediction * row.weight
@@ -409,3 +410,14 @@ print("")
 print("accuracy", accuracy)
 print("true_positve_rate", true_positive_rate)
 print("true_negative_rate", true_negative_rate)
+
+# ---------------------------------------------------------------------------
+
+loss = torch.nn.BCELoss(reduction = 'sum')
+
+loss_val = loss(
+    torch.tensor(full_prediction, dtype = torch.float32), 
+    torch.tensor(y_test, dtype = torch.float32)
+)
+
+print(loss_val / len(y_test))
