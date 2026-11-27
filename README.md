@@ -26,7 +26,7 @@ The performance of each construction and hyperparameter is evaluated on two crit
 
 A few more variables are also collected:
 
-- Number of parameter: The number of existing parameters
+- Number of parameters: The number of existing parameters
 - Trainable parameter flag: A true / false flag for checking whether all parameters are trainable (torch.nn.Parameter.requires_grad == True)
 - Number of multiply-accumulate operations (mac): As a measurement for the number of operations being computed per pass
 
