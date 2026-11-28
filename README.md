@@ -63,8 +63,6 @@ Reference:
 
 ApX Machine Learning (2026). Introduction to Neural Network. [Apxml](https://apxml.com/courses/introduction-to-neural-networks/chapter-5-building-first-neural-network/initializing-parameters).
 
-Grosse, R. (2019). CSC421/2516: Neural Networks and Deep Learning, Lecture 9: Convolutional Networks. University of Toronto. [csc421/2515](https://www.cs.toronto.edu/~rgrosse/courses/csc421_2019/readings/L09%20Convolutional%20Networks.pdf).
-
 Hastie, T., Tibshirani, R., Friedman, J. (2001). The Elements of Statistical Learning: Data Mining, Inference, and Prediction.
 
 Karpathy, A., Johnson, J., Yeung, S. (2016). CS231n: Convolutional Neural Networks for Visual Recognition. Stanford University Course Notes. [csc231](https://cs231n.github.io/convolutional-networks/).
